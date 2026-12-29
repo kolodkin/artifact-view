@@ -5,10 +5,16 @@ Found 10 run folders in heroes-of-talisman/playwright-report
 Total runs (10) <= keep count (10), nothing to delete
 Discovered artifact path: queryview-/e2e-report
 No config found at queryview-/config.json, using default: 10
-Found 13 run folders in queryview-/e2e-report
-Will delete 3 old run folders, keeping newest 10
-  - queryview-/e2e-report/878
-  - queryview-/e2e-report/877
-  - queryview-/e2e-report/876
+Found 19 run folders in queryview-/e2e-report
+Will delete 9 old run folders, keeping newest 10
+  - queryview-/e2e-report/888
+  - queryview-/e2e-report/887
+  - queryview-/e2e-report/886
+  - queryview-/e2e-report/884
+  - queryview-/e2e-report/883
+  - queryview-/e2e-report/882
+  - queryview-/e2e-report/881
+  - queryview-/e2e-report/880
+  - queryview-/e2e-report/879
 
 === Removing deleted paths from git history ===
